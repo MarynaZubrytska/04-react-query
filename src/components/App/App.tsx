@@ -64,7 +64,7 @@ export default function App() {
         {movies.length > 0 && <MovieGrid movies={movies} onSelect={setSelected} />}
         {!isLoading && !isError && query.trim() && movies.length === 0 && (
           <p style={{ textAlign: "center", opacity: 0.7 }}>
-            Nothing found for “{query}”
+            Nothing found for "{query}"
           </p>
         )}
       </main>
